@@ -44,7 +44,7 @@ public class EnemySpawner : MonoBehaviour
     public bool iniciarAlDetectarTerreno = true;
 
     [Tooltip("Texto mostrado mientras se espera detectar el terreno")]
-    public string textoEsperandoTerreno = "APUNTA AL TERRENO";
+    public string textoEsperandoTerreno = "SCAN Desert";
 
     [Header("Configuración de Rondas")]
     public List<WaveDefinition> waves = new List<WaveDefinition>();
@@ -58,10 +58,7 @@ public class EnemySpawner : MonoBehaviour
     public bool esperarAQueMueranEnemigos = true;
 
     [Header("UI Temporizador de Ronda")]
-    [Tooltip("Texto TMP que muestra 'RONDA EN: X' y luego 'RONDA X'")]
     public TMP_Text roundTimerText;
-
-    [Tooltip("Si está activo, muestra décimas de segundo (ej: RONDA EN: 19.4s). Si no, segundos enteros (ej: RONDA EN: 19s)")]
     public bool mostrarDecimas = true;
 
     [Header("Ruta del Camino")]
@@ -93,11 +90,6 @@ public class EnemySpawner : MonoBehaviour
             roundTimerText.text = textoEsperandoTerreno;
         }
     }
-
-    /// <summary>
-    /// Llamado por WorldAnchor cuando se detecta el ImageTarget del terreno.
-    /// Inicia el contador de preparación una sola vez.
-    /// </summary>
     public void NotifyTerrainDetected()
     {
         if (waveStarted)
@@ -245,7 +237,7 @@ public class EnemySpawner : MonoBehaviour
             ? $"{valor:0.0}s"
             : $"{Mathf.CeilToInt(valor)}s";
 
-        roundTimerText.text = $"RONDA EN: {tiempoFormateado}";
+        roundTimerText.text = $"ROUND IN: {tiempoFormateado}";
     }
 
     private void MostrarTituloRonda(int numeroRonda)
@@ -253,7 +245,7 @@ public class EnemySpawner : MonoBehaviour
         if (roundTimerText == null)
             return;
 
-        roundTimerText.text = $"RONDA {numeroRonda}";
+        roundTimerText.text = $"ROUND {numeroRonda}";
     }
 
     private bool HayEnemigosVivos()

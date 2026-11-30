@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
 using Vuforia;
 
 public class TowerBuilder : MonoBehaviour
@@ -23,6 +24,16 @@ public class TowerBuilder : MonoBehaviour
     [Range(0f, 1f)]
     public float opacidadOscura = 0.78f;
 
+    [Header("Estado de la Torre")]
+    [Tooltip("Texto del HUD que indica si la torre está disponible")]
+    public TMP_Text textoEstado;
+
+    public string textoDisponible = "Enabled";
+    public string textoUtilizado = "Disabled";
+
+    public Color colorDisponible = Color.white;
+    public Color colorUtilizado = Color.gray;
+
     private ObserverBehaviour mObserverBehaviour;
     private bool torreConstruida = false;
 
@@ -31,11 +42,13 @@ public class TowerBuilder : MonoBehaviour
     void Awake()
     {
         SetOverlayOscuro(false);
+        ActualizarTextoEstado();
     }
 
     void Start()
     {
         mObserverBehaviour = GetComponent<ObserverBehaviour>();
+
         if (mObserverBehaviour != null)
         {
             mObserverBehaviour.OnTargetStatusChanged += OnTargetStatusChanged;
@@ -50,12 +63,15 @@ public class TowerBuilder : MonoBehaviour
         }
     }
 
-    private void OnTargetStatusChanged(ObserverBehaviour behaviour, TargetStatus targetStatus)
+    private void OnTargetStatusChanged(
+        ObserverBehaviour behaviour,
+        TargetStatus targetStatus)
     {
         if (torreConstruida)
             return;
 
-        if (targetStatus.Status == Status.TRACKED || targetStatus.Status == Status.EXTENDED_TRACKED)
+        if (targetStatus.Status == Status.TRACKED ||
+            targetStatus.Status == Status.EXTENDED_TRACKED)
         {
             IntentarColocarTorre();
         }
@@ -66,14 +82,22 @@ public class TowerBuilder : MonoBehaviour
         if (torreConstruida || torrePrefab == null)
             return;
 
-        Vector3 posicionSpawn = transform.position + transform.up * alturaOffsetLocal;
+        Vector3 posicionSpawn =
+            transform.position + transform.up * alturaOffsetLocal;
 
         if (capaTorres.value != 0)
         {
-            Collider[] objetosEncontrados = Physics.OverlapSphere(posicionSpawn, radioDeteccion, capaTorres);
+            Collider[] objetosEncontrados = Physics.OverlapSphere(
+                posicionSpawn,
+                radioDeteccion,
+                capaTorres
+            );
+
             if (objetosEncontrados.Length > 0)
             {
-                Debug.LogWarning("TowerBuilder: ubicación ocupada por otra torre.");
+                Debug.LogWarning(
+                    "TowerBuilder: ubicación ocupada por otra torre."
+                );
                 return;
             }
         }
@@ -83,7 +107,8 @@ public class TowerBuilder : MonoBehaviour
 
     private void ColocarTorre(Vector3 posicionSpawn)
     {
-        Transform destinoPadre = padreTorre != null ? padreTorre : transform;
+        Transform destinoPadre =
+            padreTorre != null ? padreTorre : transform;
 
         GameObject nuevaTorre = Instantiate(
             torrePrefab,
@@ -95,7 +120,11 @@ public class TowerBuilder : MonoBehaviour
         if (nuevaTorre != null)
         {
             torreConstruida = true;
+
             SetOverlayOscuro(true);
+            ActualizarTextoEstado();
+
+            Debug.Log("TowerBuilder: torre construida y marcada como utilizada.");
         }
     }
 
@@ -113,14 +142,35 @@ public class TowerBuilder : MonoBehaviour
             c.g = 0f;
             c.b = 0f;
             c.a = opacidadOscura;
+
             overlayOscuroCompleto.color = c;
+        }
+    }
+
+    private void ActualizarTextoEstado()
+    {
+        if (textoEstado == null)
+            return;
+
+        if (torreConstruida)
+        {
+            textoEstado.text = textoUtilizado;
+            textoEstado.color = colorUtilizado;
+        }
+        else
+        {
+            textoEstado.text = textoDisponible;
+            textoEstado.color = colorDisponible;
         }
     }
 
     void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
-        Vector3 centro = transform.position + transform.up * alturaOffsetLocal;
+
+        Vector3 centro =
+            transform.position + transform.up * alturaOffsetLocal;
+
         Gizmos.DrawWireSphere(centro, radioDeteccion);
     }
 }
