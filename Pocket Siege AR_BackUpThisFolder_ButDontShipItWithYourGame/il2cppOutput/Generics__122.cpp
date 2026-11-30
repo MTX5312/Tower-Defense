@@ -27531,7 +27531,7 @@ IL_0077:
 #pragma clang diagnostic ignored "-Winvalid-offsetof"
 #pragma clang diagnostic ignored "-Wunused-variable"
 #endif
-// Method Definition Index: 96125
+// Method Definition Index: 96126
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeObservationPool_1__ctor_m3F93113E1D579BFB00F418F36E21BFF18C192B86_gshared (NativeObservationPool_1_tDCAD5F893002A039C500AB69B4035B7D74E93D98* __this, InstanceCtor_t8A42643773EF7D30C41CAA9C85C7505067F1810E* ___0_instanceCtor, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -27576,7 +27576,7 @@ IL_0021:
 		return;
 	}
 }
-// Method Definition Index: 96126
+// Method Definition Index: 96127
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VuObservation_tF3C656C117A5A9B97D03528A95D6C91587107631* NativeObservationPool_1_Take_m37143713A012C193021C7EAA7443CC385DA6629D_gshared (NativeObservationPool_1_tDCAD5F893002A039C500AB69B4035B7D74E93D98* __this, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>
@@ -27587,7 +27587,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR VuObservation_tF3C656C117A5A9B97D03528A95D6C9
 		return (VuObservation_tF3C656C117A5A9B97D03528A95D6C91587107631*)L_0;
 	}
 }
-// Method Definition Index: 96127
+// Method Definition Index: 96128
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NativeObservationPool_1_Put_mBF7D062CD7DF15F94AC3CEED20ACCD67C890DD99_gshared (NativeObservationPool_1_tDCAD5F893002A039C500AB69B4035B7D74E93D98* __this, VuObservation_tF3C656C117A5A9B97D03528A95D6C91587107631* ___0_observation, const RuntimeMethod* method) 
 {
 	//<source_info:<no-source>:1>

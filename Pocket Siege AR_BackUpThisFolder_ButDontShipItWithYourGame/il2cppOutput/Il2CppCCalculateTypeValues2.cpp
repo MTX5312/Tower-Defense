@@ -35718,6 +35718,7 @@ struct WorldAnchor_t4A110DE62EBA06DA757FA9E2BFC583B0B22701E2  : public MonoBehav
 	bool ___fijarTrasDetectar;
 	EnemySpawner_tBA941A38B8AC67CF1D99E92E3BB0CC9C7A14A177* ___enemySpawner;
 	Transform_tB27202C6F4E36D225EE28A13E4D662BF99785DB1* ___terrenoPrincipal;
+	TMP_Text_tE8D677872D43AD4B2AAF0D6101692A17D0B251A9* ___roundTimerText;
 	bool ___terrenoDetectadoUnaVez;
 	bool ___ancladoDefinitivamente;
 };

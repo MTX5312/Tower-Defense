@@ -249,6 +249,7 @@ extern void EnemySpawner_ActualizarTextoCuentaRegresiva_m0F5106FF966E976B4970CD5
 extern void EnemySpawner_MostrarTituloRonda_mABB7C90FABBA788E3BAEF2AF0474AFA25020D44F (void);
 extern void EnemySpawner_HayEnemigosVivos_m0D7787E230DC6720F6EFB965F7917B66F220FB57 (void);
 extern void EnemySpawner_SpawnEnemy_mDA4183B84501FB8BD3BA2DBD165CE93F20CDA0B6 (void);
+extern void EnemySpawner_ConfigurarTextoContador_m6D370901453AA04DEB3793D29F57D9EF863C107E (void);
 extern void EnemySpawner__ctor_m619CE38261A8A67AB91D66ED5BE44E56C1897E74 (void);
 extern void U3CCuentaRegresivaRondaU3Ed__26__ctor_mDEEF09431BFA47E8B3327977FB14C05D92C187DA (void);
 extern void U3CCuentaRegresivaRondaU3Ed__26_System_IDisposable_Dispose_mD1CB229FD493303E33F265E250F80E3D03DAA80B (void);
@@ -758,7 +759,7 @@ extern void SimpleGemsAnim_Start_mE3E35DFC65DBD295C65664CAA40DC239B1B051BA (void
 extern void SimpleGemsAnim_Update_m65A5F3798DD285B25501AA98DBF99464736C5EDF (void);
 extern void SimpleGemsAnim_EaseInOutQuad_m147998879DBAC5A60C32C43BAD93D7D17E2D0C6C (void);
 extern void SimpleGemsAnim__ctor_m3AEC9F12E8B8F5E1A8CD5761EC016F756C3A5B9D (void);
-static Il2CppMethodPointer s_methodPointers[753] = 
+static Il2CppMethodPointer s_methodPointers[754] = 
 {
 	CameraController_Start_m8EAAC188934ECCBD009EC00751280DCFF4D96C71,
 	CameraController_Update_mBCB871B23DBA60444D43AB56D780478BA3D355E6,
@@ -1004,6 +1005,7 @@ static Il2CppMethodPointer s_methodPointers[753] =
 	EnemySpawner_MostrarTituloRonda_mABB7C90FABBA788E3BAEF2AF0474AFA25020D44F,
 	EnemySpawner_HayEnemigosVivos_m0D7787E230DC6720F6EFB965F7917B66F220FB57,
 	EnemySpawner_SpawnEnemy_mDA4183B84501FB8BD3BA2DBD165CE93F20CDA0B6,
+	EnemySpawner_ConfigurarTextoContador_m6D370901453AA04DEB3793D29F57D9EF863C107E,
 	EnemySpawner__ctor_m619CE38261A8A67AB91D66ED5BE44E56C1897E74,
 	U3CCuentaRegresivaRondaU3Ed__26__ctor_mDEEF09431BFA47E8B3327977FB14C05D92C187DA,
 	U3CCuentaRegresivaRondaU3Ed__26_System_IDisposable_Dispose_mD1CB229FD493303E33F265E250F80E3D03DAA80B,
@@ -1545,9 +1547,9 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[15] =
 	{ 0x0600007D, Ground_set_transform_mA0874F64DCB7A6E86A1595B88D7DAF866CEBE890_AdjustorThunk },
 	{ 0x0600007E, Ground__ctor_m25EEC4B2CFAE5D03E3DFDC69040889D351F12999_AdjustorThunk },
 	{ 0x06000083, IgnoredCollider__ctor_m95DF067A3CEC11E868A4A7201EA6541893D4B0A3_AdjustorThunk },
-	{ 0x06000172, LookWeight__ctor_m9495967FD619B277AD3CE8B1281B6F2A81FE4E84_AdjustorThunk },
+	{ 0x06000173, LookWeight__ctor_m9495967FD619B277AD3CE8B1281B6F2A81FE4E84_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[753] = 
+static const int32_t s_InvokerIndices[754] = 
 {
 	13843,
 	13843,
@@ -1792,6 +1794,7 @@ static const int32_t s_InvokerIndices[753] =
 	10655,
 	10468,
 	13362,
+	10252,
 	10252,
 	13843,
 	10468,
@@ -2323,7 +2326,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	753,
+	754,
 	s_methodPointers,
 	15,
 	s_adjustorThunks,

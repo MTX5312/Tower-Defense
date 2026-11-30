@@ -1,5 +1,6 @@
 using UnityEngine;
 using Vuforia;
+using TMPro;
 
 public class WorldAnchor : MonoBehaviour
 {
@@ -19,6 +20,7 @@ public class WorldAnchor : MonoBehaviour
     [Header("Referencias del Nivel")]
     [SerializeField] private EnemySpawner enemySpawner;
     [SerializeField] private Transform terrenoPrincipal;
+    [SerializeField] private TMP_Text roundTimerText;
 
     private bool terrenoDetectadoUnaVez = false;
     private bool ancladoDefinitivamente = false;
@@ -142,6 +144,22 @@ public class WorldAnchor : MonoBehaviour
         if (enemySpawner == null)
         {
             enemySpawner = nivelInstanciado.GetComponentInChildren<EnemySpawner>();
+        }
+
+        if (enemySpawner != null && roundTimerText != null)
+        {
+            enemySpawner.ConfigurarTextoContador(roundTimerText);
+        }
+
+        if (enemySpawner == null)
+        {
+            enemySpawner =
+                nivelInstanciado.GetComponentInChildren<EnemySpawner>();
+        }
+
+        if (enemySpawner != null && roundTimerText != null)
+        {
+            enemySpawner.ConfigurarTextoContador(roundTimerText);
         }
     }
 

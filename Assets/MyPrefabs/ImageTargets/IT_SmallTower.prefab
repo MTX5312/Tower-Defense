@@ -11,7 +11,6 @@ GameObject:
   - component: {fileID: 4305038689935923091}
   - component: {fileID: 8829824479509499998}
   - component: {fileID: 2722678177509450565}
-  - component: {fileID: 4333018794525850328}
   - component: {fileID: 453984796145830339}
   m_Layer: 0
   m_Name: IT_SmallTower
@@ -61,7 +60,7 @@ MonoBehaviour:
   mMotionHint: 1
   mTrackingOptimization: 0
   mTrackingOptimizationNeedsUpgrade: 0
-  mPreview: {fileID: 4333018794525850328}
+  mPreview: {fileID: 0}
 --- !u!114 &2722678177509450565
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -106,25 +105,6 @@ MonoBehaviour:
   OnTargetLost:
     m_PersistentCalls:
       m_Calls: []
---- !u!114 &4333018794525850328
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6328013083941686845}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 1778676317, guid: 8a9a760f95896c34689febc965510927, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Vuforia.Unity.Engine.dll::Vuforia.ImageTargetPreview
-  mObserverBehaviour: {fileID: 8829824479509499998}
-  mHiddenRoot: {fileID: 0}
-  mTargetName: I_SmallTower
-  mDatasetName: 
-  mCastedBehaviour: {fileID: 8829824479509499998}
-  mMeshFilter: {fileID: 0}
-  mMeshRenderer: {fileID: 0}
 --- !u!114 &453984796145830339
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -138,9 +118,16 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TowerBuilder
   torrePrefab: {fileID: 1358214671837018854, guid: 38bb9e197dc543646958dcca2c489041, type: 3}
-  terrenoPrincipal: {fileID: 0}
+  padreTorre: {fileID: 0}
+  alturaOffsetLocal: 0
   radioDeteccion: 0.2
   capaTorres:
     serializedVersion: 2
     m_Bits: 0
-  cooldownTime: 5
+  overlayOscuroCompleto: {fileID: 0}
+  opacidadOscura: 0.78
+  textoEstado: {fileID: 0}
+  textoDisponible: Enabled
+  textoUtilizado: Disabled
+  colorDisponible: {r: 1, g: 1, b: 1, a: 1}
+  colorUtilizado: {r: 0.5, g: 0.5, b: 0.5, a: 1}

@@ -296,4 +296,20 @@ public class EnemySpawner : MonoBehaviour
             Debug.LogWarning("El prefab del enemigo no tiene EnemyController: " + enemyPrefabToSpawn.name);
         }
     }
+
+    public void ConfigurarTextoContador(TMP_Text texto)
+    {
+        if (texto == null)
+        {
+            Debug.LogWarning("EnemySpawner: no se recibió el texto del contador.");
+            return;
+        }
+
+        roundTimerText = texto;
+
+        if (!waveStarted)
+        {
+            roundTimerText.text = textoEsperandoTerreno;
+        }
+    }
 }
