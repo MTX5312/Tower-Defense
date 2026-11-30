@@ -117,7 +117,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.04, y: 0.04, z: 0.04}
+  m_LocalScale: {x: 0.013, y: 0.013, z: 0.013}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 4271013118648319850}
@@ -187,8 +187,12 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 1494556196534140895, guid: 0dd67ae9f4305f84f97dd0da5cb856ce, type: 3}
       propertyPath: range
-      value: 0.39
+      value: 0.12675
       objectReference: {fileID: 0}
+    - target: {fileID: 1494556196534140895, guid: 0dd67ae9f4305f84f97dd0da5cb856ce, type: 3}
+      propertyPath: projectilePrefab
+      value: 
+      objectReference: {fileID: 5981917599448000752, guid: ec38ea125076d1f40bfc2b5388fce4ac, type: 3}
     - target: {fileID: 2291388368196345921, guid: 0dd67ae9f4305f84f97dd0da5cb856ce, type: 3}
       propertyPath: m_Name
       value: FullCannon

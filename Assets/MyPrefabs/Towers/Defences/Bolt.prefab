@@ -48,10 +48,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f63acccd42ddc324a9172c2441082cac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ProjectileController
-  speed: 2
+  speed: 1
   damage: 100
   lifeTime: 5
   hitDistanceThreshold: 0.05
+  targetHeightOffset: 0.008125
   isPiercing: 1
   isExplosive: 0
   explosionTriggerObject: {fileID: 0}

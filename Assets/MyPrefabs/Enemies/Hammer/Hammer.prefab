@@ -29,7 +29,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 0.025, y: 0.025, z: 0.025}
+  m_LocalScale: {x: 0.008125, y: 0.008125, z: 0.008125}
   m_ConstrainProportionsScale: 1
   m_Children:
   - {fileID: 4028512572151884689}
@@ -49,7 +49,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyController
   animator: {fileID: 0}
   maxHealth: 220
-  moveSpeed: 0.03
+  moveSpeed: 0.00975
   rotationSpeed: 10
   wayPoints: []
   castle: {fileID: 0}
