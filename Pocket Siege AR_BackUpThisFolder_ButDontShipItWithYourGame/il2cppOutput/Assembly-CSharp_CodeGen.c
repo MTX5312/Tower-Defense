@@ -325,6 +325,7 @@ extern void TowerBuilder_OnTargetStatusChanged_m3A40663F2E514D403BF6854F157B8E91
 extern void TowerBuilder_IntentarColocarTorre_mC9937E2B1D6B4B362900FEE62309A53B963AD3F0 (void);
 extern void TowerBuilder_ColocarTorre_m74E75D17CE41549046D551F9B55B8F15641305D4 (void);
 extern void TowerBuilder_SetOverlayOscuro_mF3D9CA1088A4C52437CA9D4EA7A3CD8B6F3189F4 (void);
+extern void TowerBuilder_ActualizarTextoEstado_m8394E9A8A212E12DBA8AA2A0D9CD2B1B3AC67D8E (void);
 extern void TowerBuilder_OnDrawGizmosSelected_m1B6465AE7A53C479FC32D5F771AE31B851A53A93 (void);
 extern void TowerBuilder__ctor_m2B25DF0404BE4715DECF06520F7D3C8E3E25347D (void);
 extern void TowerController_Update_m6104820910BFBE9F178956A56D4168CCE64ED333 (void);
@@ -757,7 +758,7 @@ extern void SimpleGemsAnim_Start_mE3E35DFC65DBD295C65664CAA40DC239B1B051BA (void
 extern void SimpleGemsAnim_Update_m65A5F3798DD285B25501AA98DBF99464736C5EDF (void);
 extern void SimpleGemsAnim_EaseInOutQuad_m147998879DBAC5A60C32C43BAD93D7D17E2D0C6C (void);
 extern void SimpleGemsAnim__ctor_m3AEC9F12E8B8F5E1A8CD5761EC016F756C3A5B9D (void);
-static Il2CppMethodPointer s_methodPointers[752] = 
+static Il2CppMethodPointer s_methodPointers[753] = 
 {
 	CameraController_Start_m8EAAC188934ECCBD009EC00751280DCFF4D96C71,
 	CameraController_Update_mBCB871B23DBA60444D43AB56D780478BA3D355E6,
@@ -1079,6 +1080,7 @@ static Il2CppMethodPointer s_methodPointers[752] =
 	TowerBuilder_IntentarColocarTorre_mC9937E2B1D6B4B362900FEE62309A53B963AD3F0,
 	TowerBuilder_ColocarTorre_m74E75D17CE41549046D551F9B55B8F15641305D4,
 	TowerBuilder_SetOverlayOscuro_mF3D9CA1088A4C52437CA9D4EA7A3CD8B6F3189F4,
+	TowerBuilder_ActualizarTextoEstado_m8394E9A8A212E12DBA8AA2A0D9CD2B1B3AC67D8E,
 	TowerBuilder_OnDrawGizmosSelected_m1B6465AE7A53C479FC32D5F771AE31B851A53A93,
 	TowerBuilder__ctor_m2B25DF0404BE4715DECF06520F7D3C8E3E25347D,
 	TowerController_Update_m6104820910BFBE9F178956A56D4168CCE64ED333,
@@ -1543,9 +1545,9 @@ static Il2CppTokenAdjustorThunkPair s_adjustorThunks[15] =
 	{ 0x0600007D, Ground_set_transform_mA0874F64DCB7A6E86A1595B88D7DAF866CEBE890_AdjustorThunk },
 	{ 0x0600007E, Ground__ctor_m25EEC4B2CFAE5D03E3DFDC69040889D351F12999_AdjustorThunk },
 	{ 0x06000083, IgnoredCollider__ctor_m95DF067A3CEC11E868A4A7201EA6541893D4B0A3_AdjustorThunk },
-	{ 0x06000171, LookWeight__ctor_m9495967FD619B277AD3CE8B1281B6F2A81FE4E84_AdjustorThunk },
+	{ 0x06000172, LookWeight__ctor_m9495967FD619B277AD3CE8B1281B6F2A81FE4E84_AdjustorThunk },
 };
-static const int32_t s_InvokerIndices[752] = 
+static const int32_t s_InvokerIndices[753] = 
 {
 	13843,
 	13843,
@@ -1867,6 +1869,7 @@ static const int32_t s_InvokerIndices[752] =
 	13843,
 	10767,
 	10316,
+	13843,
 	13843,
 	13843,
 	13843,
@@ -2320,7 +2323,7 @@ IL2CPP_EXTERN_C const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule;
 const Il2CppCodeGenModule g_AssemblyU2DCSharp_CodeGenModule = 
 {
 	"Assembly-CSharp.dll",
-	752,
+	753,
 	s_methodPointers,
 	15,
 	s_adjustorThunks,
