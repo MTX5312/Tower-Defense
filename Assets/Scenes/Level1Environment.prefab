@@ -5143,7 +5143,7 @@ GameObject:
   - component: {fileID: 495363082031235531}
   - component: {fileID: 8010544776103879032}
   - component: {fileID: 4953541685417020527}
-  m_Layer: 0
+  m_Layer: 9
   m_Name: Terrain
   m_TagString: Untagged
   m_Icon: {fileID: 0}

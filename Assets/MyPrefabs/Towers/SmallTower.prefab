@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 71301154570250750}
   - component: {fileID: 6835367219385630261}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: SmallTower
   m_TagString: Untagged
   m_Icon: {fileID: 0}

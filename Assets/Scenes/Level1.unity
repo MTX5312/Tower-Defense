@@ -939,7 +939,7 @@ PrefabInstance:
       objectReference: {fileID: 2113191426}
     - target: {fileID: 7675397968834066022, guid: ddaee489cecdd2e42ad236f3e4c66001, type: 3}
       propertyPath: capaTorres.m_Bits
-      value: 0
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 7675397968834066022, guid: ddaee489cecdd2e42ad236f3e4c66001, type: 3}
       propertyPath: colorDisponible.b
@@ -1823,7 +1823,7 @@ PrefabInstance:
       objectReference: {fileID: 199286722}
     - target: {fileID: 453984796145830339, guid: 0a4fd0e92dea6cf499bea46236a5f1a8, type: 3}
       propertyPath: capaTorres.m_Bits
-      value: 0
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 453984796145830339, guid: 0a4fd0e92dea6cf499bea46236a5f1a8, type: 3}
       propertyPath: colorDisponible.b
@@ -2132,7 +2132,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2244683337333140118, guid: efd0e6ab36b503d458977f9a68f45326, type: 3}
       propertyPath: offsetPosicionLocal.y
-      value: -0.3
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5470394627505059401, guid: efd0e6ab36b503d458977f9a68f45326, type: 3}
       propertyPath: mHiddenRoot
@@ -3359,7 +3359,7 @@ PrefabInstance:
       objectReference: {fileID: 1186642710712362881, guid: a0c2774bc2d3d16439f48a626838fff5, type: 3}
     - target: {fileID: 5909593987993686429, guid: 839d0b305b200cd4dbebd5e9529c44b4, type: 3}
       propertyPath: capaTorres.m_Bits
-      value: 0
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 5909593987993686429, guid: 839d0b305b200cd4dbebd5e9529c44b4, type: 3}
       propertyPath: colorDisponible.b
@@ -3615,7 +3615,7 @@ PrefabInstance:
       objectReference: {fileID: 1186642710712362881, guid: 5ab597b462cf9374a903818970a978cc, type: 3}
     - target: {fileID: 5256928666290436849, guid: e7fafd3e4c50f8846a90aa31d384b289, type: 3}
       propertyPath: capaTorres.m_Bits
-      value: 0
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 5256928666290436849, guid: e7fafd3e4c50f8846a90aa31d384b289, type: 3}
       propertyPath: colorDisponible.b
@@ -3667,7 +3667,7 @@ PrefabInstance:
       objectReference: {fileID: 1186642710712362881, guid: 8516c448b47fa9040ab0aa8d34adc6fc, type: 3}
     - target: {fileID: 163940995804366744, guid: 6bfac46d096485344b2150470fd4d5ed, type: 3}
       propertyPath: capaTorres.m_Bits
-      value: 0
+      value: 256
       objectReference: {fileID: 0}
     - target: {fileID: 163940995804366744, guid: 6bfac46d096485344b2150470fd4d5ed, type: 3}
       propertyPath: colorDisponible.b
